@@ -10,7 +10,7 @@ psql -U postgres
 
 - DBをDrop<br>
 ```
-psql -U postgres
+DROP SCHEMA public CASCADE;
 ```
 
 - DBのスキーマを作成<br>
