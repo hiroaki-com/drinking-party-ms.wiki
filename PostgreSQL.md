@@ -1,3 +1,8 @@
+- サーバーを起動
+```
+docker-compose up
+```
+
 - dockerのDBコンテナへ入る<br>
 ```
 docker-compose exec db bash
